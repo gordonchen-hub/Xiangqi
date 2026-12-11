@@ -28,3 +28,9 @@
 # 忽略編輯器設定與套件檔
 .vscode/
 .cursor/
+
+# Local Ren'Py launcher preferences.
+/project.json
+
+# Generated release packages. Rebuild these from the current source before publishing.
+/Xiangqi-1.0-dists/

@@ -1,10 +1,11 @@
 ﻿# ==============================================================================
 # 0. 定義劇情背景圖片 (★ 調整大小請改這裡的 zoom 數值 ★)
 # ==============================================================================
-image bg garden = Transform("images/garden.jpg", zoom=2.0)
-image bg black_market = Transform("images/black market.jpg", zoom=2.0)
-image bg mechanical = Transform("images/mechanical.jpg", zoom=2.0)
-image bg god = Transform("images/God.jpg", zoom=1.6)
+image bg garden = "images/garden.jpg"
+image bg black_market = "images/black market.jpg"
+image bg mechanical = "images/mechanical.jpg"
+image bg god = "images/God.jpg"
+image bg room = Transform("images/room.png", size=(1920, 1080))
 
 # ==============================================================================
 # 1. 遊戲核心全局變數定義
@@ -255,7 +256,7 @@ label chapter_1_story:
     $ game_mode = "story"
     $ ai_difficulty = "story_easy"
     $ current_board_img = "images/board_bg-1.png" 
-    $ current_board_zoom = 1.66 
+    $ current_board_zoom = 1.1
     $ enemy_skills = [] 
     $ reset_board("normal")
     scene bg room 
@@ -303,7 +304,7 @@ label chapter_3_story:
     $ game_mode = "story"
     $ ai_difficulty = "story_insane" 
     $ current_board_img = "images/board_bg-3.png" 
-    $ current_board_zoom = 1.67
+    $ current_board_zoom = 1.1
     $ enemy_skills = ["no_leg_block"] 
     $ reset_board("normal")
     scene bg room 
@@ -336,7 +337,7 @@ label chapter_4_story:
     $ ai_difficulty = "god" 
     $ current_chapter = 4
     $ current_board_img = "images/board_bg-4.png"
-    $ current_board_zoom = 1.0
+    $ current_board_zoom = 1.1
     $ enemy_skills = [] 
     $ reset_board("god")
     scene bg room 
